@@ -29,7 +29,3 @@ variable "default_tags" {
 variable "pvtkey_algo" {
   type = string
 }
-
-variable "role_arn" {
-  type = string
-}
