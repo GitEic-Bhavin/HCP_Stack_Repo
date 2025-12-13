@@ -17,7 +17,7 @@ deployment "development" {
   }
 
 
-  destroy = true
+  # destroy = true 
 }
 
 # deployment "production" {
