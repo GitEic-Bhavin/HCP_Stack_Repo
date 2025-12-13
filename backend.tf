@@ -1,10 +1,10 @@
-terraform { 
-  cloud { 
+# terraform { 
+#   cloud { 
     
-    organization = "HCP_Stack" 
+#     organization = "HCP_Stack" 
 
-    workspaces { 
-      name = "stack" 
-    } 
-  } 
-}
+#     workspaces { 
+#       name = "stack" 
+#     } 
+#   } 
+# }
