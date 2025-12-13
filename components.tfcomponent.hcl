@@ -23,7 +23,7 @@ component "EC2" {
       vpc_id             = component.vpc[each.value].vpc_id
       private_subnet_ids = component.vpc[each.value].private_subnet_ids
       security_group_ids = [component.vpc[each.value].security_group_id_ssh]
-      pvtkey_algo = "ED25519"
+    # pvtkey_algo = "ED25519"
 
     }
 
@@ -40,6 +40,10 @@ component "key_pair" {
 
   for_each = var.regions
 
+  inputs = {
+    pvtkey_algo = "ED25519"
+
+  }
   providers = {
     aws = provider.aws.this[each.value]
     tls = provider.tls.this
