@@ -23,6 +23,8 @@ component "EC2" {
       vpc_id             = component.vpc[each.value].vpc_id
       private_subnet_ids = component.vpc[each.value].private_subnet_ids
       security_group_ids = [component.vpc[each.value].security_group_id_ssh]
+      pvtkey_algo = "ED25519"
+
     }
 
     key_name = component.key_pair[each.value].key_name
@@ -35,6 +37,7 @@ component "EC2" {
 
 component "key_pair" {
   source   = "./modules/key_pair"
+
   for_each = var.regions
 
   providers = {
