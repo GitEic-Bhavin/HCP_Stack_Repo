@@ -27,5 +27,5 @@ variable "default_tags" {
 }
 
 variable "pvtkey_algo" {
-  type = string
+  type = string 
 }
