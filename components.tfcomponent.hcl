@@ -49,4 +49,4 @@ component "key_pair" {
     aws = provider.aws.this[each.value]
     tls = provider.tls.this
   } 
-}
+} 
