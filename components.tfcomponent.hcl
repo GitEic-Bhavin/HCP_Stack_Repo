@@ -34,7 +34,7 @@ component "EC2" {
 }
 
 component "key_pair" {
-  source   = "./key_pair"
+  source   = "./modules/key_pair"
   for_each = var.regions
 
   providers = {

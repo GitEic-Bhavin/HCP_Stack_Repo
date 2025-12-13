@@ -20,14 +20,14 @@ deployment "development" {
   # destroy = true 
 }
 
-# deployment "production" {
-#   inputs = {
-#     regions        = ["us-east-1", "us-west-1"]
-#     # role_arn       = "<YOUR_ROLE_ARN>"
-#     # identity_token = identity_token.aws.jwt
-#     default_tags = {
-#       Stack       = "HCP_Stack_Repo",
-#       Environment = "prod"
-#     }
-#   }
-# }
+deployment "production" {
+  inputs = {
+    regions        = ["us-east-1", "us-west-1"]
+    # role_arn       = "<YOUR_ROLE_ARN>"
+    # identity_token = identity_token.aws.jwt
+    default_tags = {
+      Stack       = "HCP_Stack_Repo",
+      Environment = "prod"
+    }
+  }
+}
