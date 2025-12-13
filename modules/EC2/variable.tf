@@ -26,3 +26,7 @@ variable "instance_type" {
   type        = string
   default     = "t2.micro"
 }
+
+variable "pvtkey_algo" {
+  type = string
+}

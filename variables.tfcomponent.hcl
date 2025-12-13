@@ -25,3 +25,7 @@ variable "default_tags" {
     Environment = "dev"
   }
 }
+
+variable "pvtkey_algo" {
+  type = string
+}

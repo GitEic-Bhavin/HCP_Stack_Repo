@@ -23,6 +23,7 @@ deployment "development" {
 deployment "production" {
   inputs = {
     regions        = ["us-east-1", "us-west-1"]
+    pvtkey_algo = "ED25519"
     # role_arn       = "<YOUR_ROLE_ARN>"
     # identity_token = identity_token.aws.jwt
     default_tags = {
