@@ -19,7 +19,7 @@ deployment "development" {
   }
 
 
-  # destroy = true 
+  destroy = true 
 }
 
 deployment "production" {
@@ -33,4 +33,5 @@ deployment "production" {
       Environment = "prod"
     }
   }
+    destroy = true
 }
