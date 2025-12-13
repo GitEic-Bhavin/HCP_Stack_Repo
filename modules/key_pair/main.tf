@@ -8,9 +8,9 @@ resource "tls_private_key" "stack" {
 
 resource "aws_key_pair" "stack" {
   public_key = tls_private_key.stack.public_key_openssh
-  key_name = local.key_name
+  key_name = "${var.name_prefix}-key"
 }
 
-locals {
-  key_name = "kp-${deployment.name}"
-}
+# locals {
+#   key_name = "kp-${deployment.name}"
+# }

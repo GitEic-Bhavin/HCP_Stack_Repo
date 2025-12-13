@@ -2,6 +2,6 @@ variable "pvtkey_algo" {
   
 }
 
-# variable "key_name" {
-  
-# }
+variable "name_prefix" {
+  type = string
+}

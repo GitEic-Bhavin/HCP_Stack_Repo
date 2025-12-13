@@ -42,7 +42,7 @@ component "key_pair" {
 
   inputs = {
     pvtkey_algo = "ED25519"
-    # key_name = 
+    name_prefix = "${var.default_tags.Environment}-${each.value}"
 
   }
   providers = {
