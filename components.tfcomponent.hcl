@@ -42,6 +42,7 @@ component "key_pair" {
 
   inputs = {
     pvtkey_algo = "ED25519"
+    key_name = 
 
   }
   providers = {
