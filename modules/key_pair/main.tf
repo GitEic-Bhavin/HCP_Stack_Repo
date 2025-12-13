@@ -12,5 +12,5 @@ resource "aws_key_pair" "stack" {
 }
 
 locals {
-  key_name = var.key_name != null ? var.key_name : "kp-${terraform.workspace}"
+  key_name = "kp-${deployment.name}"
 }
